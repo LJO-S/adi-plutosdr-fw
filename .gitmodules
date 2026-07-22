@@ -11,5 +11,5 @@
 	branch = 2018_R1
 [submodule "hdl"]
 	path = hdl
-	url = https://github.com/analogdevicesinc/hdl
-	branch = hdl_2018_r1
+	url = git@github.com:LJO-S/adi-libiio-hdl.git
+	branch = e200-custom
